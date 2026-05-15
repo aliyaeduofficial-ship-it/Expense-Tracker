@@ -1,0 +1,7 @@
+food - 550
+travel - 200
+internet - 1600
+shopping - 2500
+electricity bill - 2000
+mobile load - 200
+university fee - 15000
